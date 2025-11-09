@@ -9,7 +9,7 @@ const BestSeller = () => {
     const [BestSeller, setBestSeller] = useState([]);
 
     useEffect(() => {
-        const bestProduct = products.filter((item) => (item.BestSeller));
+        const bestProduct = products.filter((item) => (item.BestSeller));  // fileter check the value is true and pick first 6 items
         setBestSeller(bestProduct.slice(0, 6))
     }, [])
     return (

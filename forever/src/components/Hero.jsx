@@ -3,7 +3,7 @@ import { assets } from '../assets/assets'
 
 const Hero = () => {
   return (
-
+// fragments
     <>
         <div className="container ">
             <div className="row ">

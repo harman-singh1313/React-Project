@@ -83,12 +83,15 @@ const Navbar = () => {
       </nav>
       <div className="container p-0 bg-light border-1 border-bottom">
         <div className="row ">
+          
           <div className="col-12">
             <div className={show?"row justify-content-center":"d-none"}>
+
             <div className= "col-8 d-block d-flex my-3 border border-2 rounded-pill py-2">
             <input type="text" name="search" id="search" className="border-0 border flex-grow-1 bg-light" placeholder="Enter your item" />
             <i className="fa-solid fa-magnifying-glass my-auto"></i>
           </div>
+
           <div className="col-1 my-auto">
                   <i className="fa-solid fa-xmark my-auto" onClick={()=>setShow(!show)}></i>
           </div>
